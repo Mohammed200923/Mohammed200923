@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Printed Chitosan–rGO Memristors · Brochure</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+@page { size: 297mm 210mm; margin: 0; }
+:root {
+  --teal:#0E3F3C; --cream:#F4F4E9; --paper:#FBFAF4; --soft:#3F5F5C; --mint:#BFD8D5;
+  --coral:#C95E50; --orange:#F2A58F; --blue:#6CB8C9;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: 'IBM Plex Sans', Arial, sans-serif; color: var(--teal); font-size: 8.6pt; line-height: 1.38; }
+.page { width: 297mm; height: 210mm; display: grid; grid-template-columns: 99mm 99mm 99mm; page-break-after: always; overflow: hidden; }
+.page:last-child { page-break-after: auto; }
+.panel { padding: 10mm 9mm; position: relative; display: flex; flex-direction: column; overflow: hidden; }
+.dark { background: var(--teal); color: var(--cream); }
+.cream { background: var(--cream); }
+.paper { background: var(--paper); }
+h1, h2, h3, .num { font-family: 'Space Grotesk', Arial, sans-serif; margin: 0; }
+h1 { font-size: 27pt; line-height: 1.02; font-weight: 700; }
+h2 { font-size: 16pt; line-height: 1.1; font-weight: 700; margin-bottom: 3mm; }
+h3 { font-size: 10.5pt; font-weight: 700; margin: 3.2mm 0 1.2mm; }
+p { margin: 0 0 2mm; }
+.eyebrow { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 7.6pt; font-weight: 700; letter-spacing: 1.4pt; color: var(--coral); margin-bottom: 1.6mm; }
+.dark .eyebrow { color: var(--orange); }
+.lead { font-size: 9.6pt; color: var(--soft); }
+.dark .lead { color: var(--mint); }
+.small { font-size: 7.2pt; line-height: 1.35; }
+.muted { color: var(--soft); }
+.dark .muted { color: var(--mint); }
+.tile { border-radius: 4mm; padding: 3mm 3.6mm; box-shadow: 1.6mm 1.6mm 0 rgba(10,43,41,.45); margin-bottom: 3.6mm; }
+.tile .num { font-size: 19pt; font-weight: 700; line-height: 1; margin-bottom: 1mm; }
+.t-orange { background: var(--orange); color: var(--teal); }
+.t-blue { background: var(--blue); color: var(--teal); }
+.t-coral { background: var(--coral); color: #FFF7F1; }
+.t-paper { background: var(--paper); color: var(--teal); }
+.card { background: #FFFFFF; border-radius: 3mm; padding: 2mm; box-shadow: 1.2mm 1.2mm 0 rgba(14,63,60,.16); margin: 1.5mm 0 1.2mm; }
+.card img { width: 100%; display: block; }
+.cap { font-size: 6.6pt; color: var(--soft); margin: 0 0 2.6mm; }
+.pill { display: inline-block; font-family: 'Space Grotesk', Arial, sans-serif; font-weight: 700; font-size: 7pt; letter-spacing: 1pt; background: var(--coral); color: #FFF7F1; padding: 1mm 2.6mm; border-radius: 10mm; }
+ul.ticks { list-style: none; padding: 0; margin: 0 0 2mm; }
+ul.ticks li { position: relative; padding-left: 4.2mm; margin-bottom: 1.4mm; }
+ul.ticks li::before { content: ""; position: absolute; left: 0; top: 1.25mm; width: 2.2mm; height: 2.2mm; border-radius: .6mm; background: var(--coral); }
+.dark ul.ticks li::before { background: var(--orange); }
+.steps { display: flex; flex-direction: column; gap: 1.6mm; }
+.step { display: flex; gap: 2.4mm; align-items: flex-start; }
+.step b.n { flex: none; width: 5.4mm; height: 5.4mm; border-radius: 1.4mm; background: var(--teal); color: var(--cream); font-family: 'Space Grotesk', Arial, sans-serif; font-size: 7.6pt; display: flex; align-items: center; justify-content: center; box-shadow: .8mm .8mm 0 var(--coral); }
+.cube { width: 15mm; height: 15mm; }
+.legend { display: grid; grid-template-columns: 4mm 1fr; gap: 1.2mm 2mm; align-items: center; font-size: 7.4pt; }
+.sw { width: 4mm; height: 4mm; border-radius: 1mm; }
+.foot { margin-top: auto; }
+.timeline { display: flex; align-items: flex-end; gap: 1.4mm; height: 26mm; margin: 2mm 0 1mm; }
+.timeline div { flex: 1; border-radius: 1.6mm; box-shadow: .9mm .9mm 0 rgba(10,43,41,.45); }
+.tl-labels { display: flex; gap: 1.4mm; font-size: 6.1pt; line-height: 1.2; }
+.tl-labels span { flex: 1; }
+.refs p { font-size: 6.5pt; line-height: 1.3; margin-bottom: 1mm; }
+</style></head>
+<body>
+
+<!-- ================= OUTSIDE (print side 1): inside flap | back | front cover ================= -->
+<div class="page">
+
+  <!-- inside flap: seen first when the cover opens -->
+  <div class="panel cream">
+    <div class="eyebrow">AT A GLANCE</div>
+    <h2>The idea in 30 seconds</h2>
+    <p class="lead">A memristor is a resistor that remembers. It stores a value and computes with it in the same place, like a synapse in the brain.</p>
+    <div class="tile t-blue" style="margin-top:2mm;">
+      <div class="num">10³ range</div>
+      <div class="small">ON/OFF ratio just below the percolation threshold, the range brain-like learning needs <b>(simulated)</b></div>
+    </div>
+    <div class="tile t-orange">
+      <div class="num">~100 °C</div>
+      <div class="small">hottest process step. Ambient air, no vacuum, no cleanroom</div>
+    </div>
+    <div class="tile t-coral">
+      <div class="num">~$1</div>
+      <div class="small">estimated materials per device in a 90-device run; under 1 cent of material ends up inside one device</div>
+    </div>
+    <h3 style="margin-top:2mm;">Where it could be used</h3>
+    <ul class="ticks">
+      <li><b>Disposable sensors</b> that learn on the device, leaving far less e-waste behind</li>
+      <li><b>Smart packaging</b> printed on the same paper as the label</li>
+      <li><b>Low-cost edge-AI chips</b> for schools and places without cleanrooms</li>
+    </ul>
+    <div class="foot small muted">Status: computational design study. Lab work starts 27 November 2026; measured results expected by February 2027.</div>
+  </div>
+
+  <!-- back panel -->
+  <div class="panel dark">
+    <div class="eyebrow">THE TEAM</div>
+    <h2 style="color:#F4F4E9;">Meet us at our booth</h2>
+    <p style="font-size:9.4pt; margin-bottom:1mm;"><b>Mohammed Khaled Albadrani</b></p>
+    <p style="font-size:9.4pt; margin-bottom:1mm;"><b>Maan Mohamad Alsulaimani</b></p>
+    <p style="font-size:9.4pt;"><b>Faez Kurdi</b></p>
+    <p class="muted small">SAIF 2026 · Project ID SAIF120131</p>
+
+    <div style="display:flex; gap:4mm; align-items:center; margin:5mm 0 4mm;">
+      <div style="background:#FFFFFF; border-radius:2.5mm; padding:1.6mm; box-shadow:1.4mm 1.4mm 0 #C95E50;"><img src="qr.svg" alt="QR code to the simulation code and data" style="width:26mm; height:26mm; display:block;"></div>
+      <div class="small"><b style="color:#F2A58F;">Scan for the code and data</b><br>Every simulated number in this brochure can be reproduced from our open repository.<br><span class="muted">github.com/Mohammed200923/cs-rgo-memristor-sim</span></div>
+    </div>
+
+    <div class="eyebrow" style="margin-top:1mm;">KEY REFERENCES</div>
+    <div class="refs">
+      <p>[1] IEA, <i>Energy and AI</i>, 2025.</p>
+      <p>[2] J. Chen et al., <i>InfoMat</i> 7, e70000, 2025: inkjet-printed memristors on paper.</p>
+      <p>[5] B. Zhao et al., <i>InfoMat</i> 4, e12350, 2022: chitosan–rGO bio-memristor.</p>
+      <p>[6] J.-G. Min, W.-J. Cho, <i>Micromachines</i> 12, 1259, 2021.</p>
+      <p>[24] S. Stankovich et al., <i>Nature</i> 442, 282, 2006.</p>
+      <p>[25] A. Boroumand et al., ASPLOS 2018, 316–331.</p>
+    </div>
+    <div class="foot small muted">Figures from our project poster; Fig. 3 and Fig. 5 on the poster were created with BioRender.com. Laboratory phase planned at King Abdulaziz University, Jeddah, subject to confirmation.</div>
+  </div>
+
+  <!-- front cover -->
+  <div class="panel dark" style="padding-top:12mm;">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <div class="eyebrow" style="margin:0;">SAIF 2026 · SAIF120131</div>
+      <img src="flag_sa.svg" alt="Saudi Arabia flag" style="width:10mm; height:6.7mm; object-fit:cover; border-radius:.6mm;">
+    </div>
+    <h1 style="margin-top:7mm; color:#F4F4E9;">Printing AI hardware on paper</h1>
+    <p class="lead" style="margin-top:4mm;">Printed chitosan–rGO memristors on paper substrates for sustainable neuromorphic computing</p>
+    <div style="margin:5mm -3mm 0; display:flex; justify-content:center;">
+      <img src="stack.svg" alt="Isometric drawing of the device: paper, bottom silver electrode, chitosan-rGO layer with graphene flakes, top silver electrode and a silver filament" style="width:84mm; height:70.7mm;">
+    </div>
+    <p class="small" style="text-align:center; color:#BFD8D5; margin-top:-1mm;">Ag / chitosan–rGO / Ag, printed on paper</p>
+    <div class="foot">
+      <div class="pill" style="background:#F2A58F; color:#0E3F3C;">FROM SHRIMP SHELLS TO SYNAPSES</div>
+      <p class="small" style="margin-top:3mm; color:#F4F4E9;">Mohammed Khaled Albadrani · Maan Mohamad Alsulaimani · Faez Kurdi</p>
+    </div>
+  </div>
+</div>
+
+<!-- ================= INSIDE (print side 2): problem | solution | results ================= -->
+<div class="page">
+
+  <!-- inside left: problem -->
+  <div class="panel paper">
+    <div class="eyebrow">1 · THE PROBLEM</div>
+    <h2>AI is eating electricity</h2>
+    <div style="display:flex; gap:3mm;">
+      <div class="tile t-orange" style="flex:1.25;"><div class="num" style="font-size:15pt;">415 → 945</div><div class="small">TWh of data-centre electricity, 2024 → 2030 [1]</div></div>
+      <div class="tile t-blue" style="flex:1;"><div class="num" style="font-size:15pt;">63%</div><div class="small">of energy spent just moving data [25]</div></div>
+    </div>
+    <div class="card"><img src="fig1.png" alt="Fig. 1: projected data-centre demand, the von Neumann bottleneck, and in-memory computing"></div>
+    <p class="cap">Fig. 1 · In normal computers memory and processor are separate, so data shuttles back and forth. A memristor stores and computes in one device.</p>
+    <h3>The fix creates e-waste</h3>
+    <p>Memristors could be about 1000× more efficient [5, 7]. But today’s best ones are made from HfO₂ or TaOₓ in vacuum above 300 °C, on materials that never break down [3, 4].</p>
+    <p>Billions of AI devices would trade an energy problem for an <b>e-waste problem</b>. Greener biopolymer devices exist, but in the closest studies nobody combined a bio-derived layer with printing on paper.</p>
+    <div class="foot tile t-paper" style="box-shadow:1.2mm 1.2mm 0 rgba(14,63,60,.25); margin-bottom:0;">
+      <div class="small"><b>Our question:</b> can a printed chitosan–rGO layer on paper work as a memristor for brain-like computing, and at what rGO loading does it work best?</div>
+    </div>
+  </div>
+
+  <!-- inside middle: solution -->
+  <div class="panel cream">
+    <div class="eyebrow">2 · OUR SOLUTION</div>
+    <h2>Shrimp shells + graphene + paper</h2>
+    <ul class="ticks">
+      <li><b>Chitosan</b> from shrimp-shell food waste: biodegradable, water-based, silver ions move through it</li>
+      <li><b>Reduced graphene oxide (rGO)</b>, made with vitamin C instead of toxic hydrazine</li>
+      <li><b>Inkjet-printed on paper</b> in normal air; only the cure is heated, to ~100 °C</li>
+    </ul>
+    <h3>How it switches</h3>
+    <div style="display:flex; gap:3mm; align-items:center;">
+      <img src="stack.svg" alt="" style="width:38mm; height:32mm;">
+      <div class="legend">
+        <div class="sw" style="background:#D5DDE0;"></div><span>Top silver electrode</span>
+        <div class="sw" style="background:#9CC08A;"></div><span>Chitosan–rGO, 150 nm</span>
+        <div class="sw" style="background:#D5DDE0;"></div><span>Bottom silver electrode</span>
+        <div class="sw" style="background:#EFE6D2;"></div><span>Paper</span>
+      </div>
+    </div>
+    <p style="margin-top:2mm;"><b style="color:#C95E50;">ON:</b> voltage pushes silver ions through the chitosan until they form a thin filament. <b style="color:#C95E50;">OFF:</b> reverse voltage breaks it. rGO flakes act as stepping stones that guide the filament.</p>
+    <h3>Our hypothesis</h3>
+    <div class="card"><img src="fig2.png" alt="Fig. 2: too little rGO gives random filaments; the optimal window guides growth; too much rGO percolates and shorts the device"></div>
+    <p class="cap">Fig. 2 · Best ON/OFF should sit just below the percolation threshold, where rGO flakes almost, but not quite, touch.</p>
+    <div class="foot small muted"><b style="color:#0E3F3C;">What’s new:</b> Zhao [5] had the material but didn’t print it; Chen [2] printed on paper but with inorganic materials; Min &amp; Cho [6] found no optimum. We combine all three and explain the optimum.</div>
+  </div>
+
+  <!-- inside right: results and plan -->
+  <div class="panel paper">
+    <div class="eyebrow">3 · RESULTS SO FAR</div>
+    <h2>Promising, in simulation</h2>
+    <span class="pill" style="align-self:flex-start; margin-bottom:2.4mm;">SIMULATION ONLY · NO DEVICE YET</span>
+    <div class="card"><img src="fig6.png" alt="Fig. 6: pinched I-V loops through zero, and single-lobe loop area falling with frequency"></div>
+    <p class="cap">Fig. 6 · Pinched loops that shrink as frequency rises (4.2×10⁻⁵ → 6.9×10⁻⁷ V·A): the fingerprint of a memristor.</p>
+    <div class="card"><img src="fig7.png" alt="Fig. 7: ON/OFF ratio rising into the 10 cubed range just below the assumed 22 wt% threshold"></div>
+    <p class="cap">Fig. 7 · ON/OFF reaches the 10³ range just below the threshold. Its position depends on the assumed 22 wt% threshold, which the lab will measure.</p>
+    <h3>Next: 90 printed devices</h3>
+    <p class="small">10 devices at each of 9 log-spaced rGO loadings (0–16 wt%), compared by ANOVA. Refuted if ON/OFF rises steadily with no collapse.</p>
+    <div class="timeline" aria-hidden="true">
+      <div style="height:30%; background:#6CB8C9;"></div>
+      <div style="height:45%; background:#6CB8C9;"></div>
+      <div style="height:60%; background:#F2A58F;"></div>
+      <div style="height:78%; background:#F2A58F;"></div>
+      <div style="height:100%; background:#C95E50;"></div>
+    </div>
+    <div class="tl-labels">
+      <span><b>27 Nov</b><br>lab, models</span><span><b>8 Dec</b><br>ink, pilot</span><span><b>26 Dec</b><br>print 90</span><span><b>17 Jan</b><br>test</span><span><b>Feb 2027</b><br>results</span>
+    </div>
+  </div>
+</div>
+
+</body></html>
