@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Printing AI hardware on paper · SAIF 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+@page { size: 210mm 297mm; margin: 0; }
+:root { --teal:#0E3F3C; --cream:#F4F4E9; --paper:#FBFAF4; --soft:#3F5F5C; --mint:#BFD8D5; --coral:#C95E50; --orange:#F2A58F; --blue:#6CB8C9; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { width: 210mm; height: 297mm; overflow: hidden; background: var(--cream); color: var(--teal); font-family: 'IBM Plex Sans', Arial, sans-serif; font-size: 8.8pt; line-height: 1.38; position: relative; }
+h1, h2, h3, .num, .eyebrow, .pill { font-family: 'Space Grotesk', Arial, sans-serif; margin: 0; }
+p { margin: 0; }
+.eyebrow { font-size: 7.6pt; font-weight: 700; letter-spacing: 1.4pt; color: var(--coral); }
+h2 { font-size: 15pt; font-weight: 700; line-height: 1.1; }
+h3 { font-size: 10.5pt; font-weight: 700; }
+.muted { color: var(--soft); }
+.small { font-size: 7.4pt; line-height: 1.35; }
+.pill { display: inline-block; font-size: 7pt; font-weight: 700; letter-spacing: 1pt; padding: 1mm 2.8mm; border-radius: 10mm; background: var(--coral); color: #FFF7F1; }
+
+/* hero */
+.hero { background: var(--teal); color: var(--cream); padding: 10mm 12mm 0; height: 74mm; position: relative; overflow: hidden; }
+.hero .eyebrow { color: var(--orange); }
+.hero h1 { font-size: 34pt; font-weight: 700; line-height: 0.98; margin-top: 4mm; width: 105mm; }
+.hero .sub { color: var(--mint); font-size: 10pt; width: 98mm; margin-top: 4mm; }
+.hero .stack { position: absolute; right: 30mm; top: 6mm; width: 78mm; height: 65.7mm; }
+.hero .flag { position: absolute; right: 12mm; top: 9mm; width: 10mm; height: 6.7mm; object-fit: cover; border-radius: .6mm; }
+.hero .names { position: absolute; left: 12mm; bottom: 7mm; font-size: 7.6pt; color: var(--cream); }
+.hero .names b { color: var(--orange); }
+.label3d { position: absolute; width: 24mm; line-height: 1.15; font-size: 6.4pt; color: var(--mint); font-family: 'Space Grotesk', Arial, sans-serif; letter-spacing: .4pt; }
+.label3d::before { content: ""; display: inline-block; width: 4mm; height: .3mm; background: var(--mint); vertical-align: middle; margin-right: 1.2mm; }
+
+/* bubble */
+.bubble { position: absolute; left: 12mm; top: 67mm; width: 112mm; background: var(--orange); color: var(--teal); border-radius: 4mm; padding: 3.2mm 4.4mm 3.2mm 15mm; box-shadow: 1.6mm 1.6mm 0 rgba(10,43,41,.5); }
+.bubble .q { position: absolute; left: 3.6mm; top: 50%; transform: translateY(-50%); width: 8.5mm; height: 8.5mm; border-radius: 50%; background: var(--teal); color: var(--orange); font-family: 'Space Grotesk', Arial, sans-serif; font-weight: 700; font-size: 13pt; display: flex; align-items: center; justify-content: center; }
+.bubble b { font-family: 'Space Grotesk', Arial, sans-serif; }
+
+.wrap { padding: 0 12mm; }
+.stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5mm; margin-top: 17mm; }
+.tile { border-radius: 4mm; padding: 3.4mm 4mm; box-shadow: 1.8mm 1.8mm 0 rgba(10,43,41,.45); }
+.tile .num { font-size: 20pt; font-weight: 700; line-height: 1; margin-bottom: 1.2mm; }
+.t-blue { background: var(--blue); } .t-coral { background: var(--coral); color: #FFF7F1; } .t-paper { background: var(--paper); } .t-teal { background: var(--teal); color: var(--cream); }
+
+/* flow */
+.flow { display: flex; align-items: flex-start; justify-content: space-between; margin-top: 3mm; }
+.fstep { width: 30mm; text-align: center; }
+.icon { width: 16mm; height: 16mm; margin: 0 auto 1.6mm; border-radius: 4.5mm; background: var(--paper); box-shadow: 1.4mm 1.4mm 0 rgba(14,63,60,.22); display: flex; align-items: center; justify-content: center; }
+.icon svg { width: 11mm; height: 11mm; }
+.arrow { margin-top: 6mm; width: 6mm; height: 4mm; }
+.fstep b { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 8pt; display: block; }
+.fstep span { font-size: 6.9pt; color: var(--soft); line-height: 1.25; display: block; }
+
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: 4mm; }
+.card { background: #FFFFFF; border-radius: 3mm; padding: 2mm; box-shadow: 1.3mm 1.3mm 0 rgba(14,63,60,.16); }
+.card img { width: 100%; display: block; }
+.cap { font-size: 6.7pt; color: var(--soft); margin-top: 1.6mm; }
+.sw { display: flex; gap: 3mm; margin-top: 2mm; }
+.sw > div { flex: 1; background: var(--paper); border-radius: 3mm; padding: 2mm; box-shadow: 1.3mm 1.3mm 0 rgba(14,63,60,.16); text-align: center; }
+.sw svg { width: 100%; height: 22mm; display: block; }
+.sw b { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 8pt; }
+
+/* footer band */
+.cta { position: absolute; left: 0; right: 0; bottom: 0; height: 40mm; background: var(--teal); color: var(--cream); padding: 7mm 12mm; display: flex; gap: 7mm; align-items: center; }
+.qr { background: #FFFFFF; border-radius: 3mm; padding: 1.8mm; box-shadow: 1.8mm 1.8mm 0 var(--coral); flex: none; }
+.qr img { width: 27mm; height: 27mm; display: block; }
+.cta h2 { color: var(--cream); font-size: 17pt; }
+.cta .muted { color: var(--mint); }
+.refs { font-size: 6.2pt; color: var(--mint); line-height: 1.3; margin-top: 2mm; }
+</style></head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="eyebrow">SAIF 2026 · PROJECT SAIF120131</div>
+  <h1>Printing AI hardware on paper</h1>
+  <p class="sub">A brain-like memory device made from <b style="color:#F4F4E9;">shrimp-shell waste</b> and graphene, printed with an inkjet printer.</p>
+  <img class="stack" src="stack.svg" alt="Isometric drawing of the device: paper, bottom silver electrode, chitosan-rGO layer with graphene flakes, top silver electrode and a silver filament">
+  <span class="label3d" style="left:181mm; top:26.6mm;">TOP SILVER</span>
+  <span class="label3d" style="left:181mm; top:33.6mm;">CHITOSAN<br>+ rGO</span>
+  <span class="label3d" style="left:181mm; top:41.2mm;">BOTTOM SILVER</span>
+  <span class="label3d" style="left:181mm; top:46.8mm;">PAPER</span>
+</div>
+
+<!-- DID YOU KNOW -->
+<div class="bubble">
+  <div class="q">?</div>
+  <p><b>Did you know?</b> About <b>63%</b> of a computer’s energy goes on moving data between memory and processor, not on computing [25]. Our device stores <i>and</i> computes in one place, like a synapse.</p>
+</div>
+
+<div class="wrap">
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="tile t-blue"><div class="num">415 → 945</div><p class="small">TWh: data-centre electricity, 2024 → 2030 [1]. More than double in six years.</p></div>
+    <div class="tile t-coral"><div class="num">10³ range</div><p class="small">ON/OFF ratio just below the percolation threshold, the range brain-like learning needs (simulated)</p></div>
+    <div class="tile t-paper"><div class="num">~$1</div><p class="small">estimated materials per device; under 1 cent of material ends up inside one device</p></div>
+  </div>
+
+  <!-- FLOW -->
+  <div style="margin-top:5mm;">
+    <div class="eyebrow">FROM SHRIMP SHELL TO SYNAPSE</div>
+    <div class="flow">
+      <div class="fstep"><div class="icon"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M48 30a18 18 0 1 1-18-18c9 0 15 6 15 14a11 11 0 0 1-11 11c-6 0-9-4-9-8a6 6 0 0 1 6-6" fill="none" stroke="#C95E50" stroke-width="5" stroke-linecap="round"/></svg></div><b>Shrimp shells</b><span>food waste becomes chitosan</span></div>
+      <svg class="arrow" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h18M13 2l7 6-7 6" fill="none" stroke="#0E3F3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="fstep"><div class="icon"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M30 6C30 6 13 28 13 38a17 17 0 0 0 34 0C47 28 30 6 30 6Z" fill="#0E3F3C"/><circle cx="23" cy="38" r="2.6" fill="#F2A58F"/><circle cx="33" cy="44" r="2.2" fill="#F2A58F"/><circle cx="35" cy="33" r="1.8" fill="#F2A58F"/></svg></div><b>Ink</b><span>chitosan + rGO, reduced with vitamin C</span></div>
+      <svg class="arrow" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h18M13 2l7 6-7 6" fill="none" stroke="#0E3F3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="fstep"><div class="icon"><svg viewBox="0 0 60 60" aria-hidden="true"><rect x="16" y="6" width="28" height="14" rx="2" fill="#6CB8C9"/><rect x="6" y="18" width="48" height="22" rx="4" fill="#0E3F3C"/><rect x="16" y="34" width="28" height="20" rx="1.5" fill="#FBFAF4" stroke="#0E3F3C" stroke-width="2"/><path d="M21 42h18M21 47h12" stroke="#C95E50" stroke-width="2.4" stroke-linecap="round"/></svg></div><b>Inkjet print</b><span>silver / ink / silver on paper</span></div>
+      <svg class="arrow" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h18M13 2l7 6-7 6" fill="none" stroke="#0E3F3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="fstep"><div class="icon"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M30 8c-6 8-14 14-14 26a14 14 0 0 0 28 0c0-6-3-10-6-13 0 5-2 8-5 9 2-8-1-15-3-22Z" fill="#C95E50"/><path d="M30 34c-3 3-5 6-5 9a5 5 0 0 0 10 0c0-3-2-6-5-9Z" fill="#F2A58F"/></svg></div><b>Cure ~100 °C</b><span>normal air, no vacuum or cleanroom</span></div>
+      <svg class="arrow" viewBox="0 0 24 16" aria-hidden="true"><path d="M0 8h18M13 2l7 6-7 6" fill="none" stroke="#0E3F3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="fstep"><div class="icon"><svg viewBox="0 0 60 60" aria-hidden="true"><rect x="15" y="15" width="30" height="30" rx="4" fill="#0E3F3C"/><rect x="22" y="22" width="16" height="16" rx="2" fill="#9CC08A"/><path d="M21 15V8M30 15V8M39 15V8M21 52v-7M30 52v-7M39 52v-7M15 21H8M15 30H8M15 39H8M52 21h-7M52 30h-7M52 39h-7" stroke="#0E3F3C" stroke-width="3" stroke-linecap="round"/></svg></div><b>Memristor</b><span>stores and computes, like a synapse</span></div>
+    </div>
+  </div>
+
+  <!-- HOW + HYPOTHESIS -->
+  <div class="cols">
+    <div>
+      <div class="eyebrow">HOW IT SWITCHES</div>
+      <h2 style="margin-top:1mm;">A thread of silver, on and off</h2>
+      <div class="sw">
+        <div>
+          <svg viewBox="0 0 200 120" aria-label="OFF state: no silver filament between the electrodes"><rect x="14" y="98" width="172" height="10" rx="3" fill="#EFE6D2"/><rect x="18" y="84" width="164" height="10" rx="3" fill="#D5DDE0"/><rect x="18" y="38" width="164" height="44" rx="4" fill="#9CC08A"/><rect x="38" y="50" width="16" height="6" rx="1.5" fill="#25302F"/><rect x="80" y="64" width="16" height="6" rx="1.5" fill="#25302F"/><rect x="128" y="48" width="16" height="6" rx="1.5" fill="#25302F"/><rect x="150" y="66" width="16" height="6" rx="1.5" fill="#25302F"/><rect x="18" y="22" width="164" height="12" rx="3" fill="#D5DDE0"/><circle cx="96" cy="74" r="3" fill="#C9D2D6"/><circle cx="104" cy="46" r="3" fill="#C9D2D6"/></svg>
+          <b>OFF</b><p class="small muted">no thread: high resistance</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 200 120" aria-label="ON state: a silver filament crosses the chitosan-rGO layer, guided by graphene flakes"><rect x="14" y="98" width="172" height="10" rx="3" fill="#EFE6D2"/><rect x="18" y="84" width="164" height="10" rx="3" fill="#D5DDE0"/><rect x="18" y="38" width="164" height="44" rx="4" fill="#9CC08A"/><rect x="38" y="50" width="16" height="6" rx="1.5" fill="#25302F"/><rect x="92" y="62" width="16" height="6" rx="1.5" fill="#25302F"/><rect x="128" y="48" width="16" height="6" rx="1.5" fill="#25302F"/><rect x="150" y="66" width="16" height="6" rx="1.5" fill="#25302F"/><path d="M100 84 L96 72 L100 65 L104 52 L100 38" fill="none" stroke="#FF8F6E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="18" y="22" width="164" height="12" rx="3" fill="#D5DDE0"/></svg>
+          <b>ON</b><p class="small muted">silver thread forms, guided by rGO</p>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="eyebrow">OUR HYPOTHESIS</div>
+      <h2 style="margin-top:1mm;">There is a best amount of rGO</h2>
+      <div class="card" style="margin-top:2mm;"><img src="fig2.png" alt="Fig. 2: too little rGO gives random filaments; the optimal window guides growth; too much rGO percolates and shorts the device"></div>
+      <p class="cap">Too little: random threads. Too much: the flakes touch and short it. Best: just below the percolation threshold.</p>
+    </div>
+  </div>
+
+  <!-- RESULT -->
+  <div class="cols" style="grid-template-columns: 1fr 1.15fr; align-items:center; margin-top:4mm;">
+    <div class="card"><img src="fig7.png" alt="Fig. 7: ON/OFF ratio rising into the 10 cubed range just below the assumed 22 wt% threshold; resistances versus rGO loading"></div>
+    <div>
+      <span class="pill">SIMULATION ONLY · NO DEVICE YET</span>
+      <h2 style="margin-top:2mm;">Key result</h2>
+      <p style="margin-top:1.4mm;">Our model reaches an ON/OFF ratio in the <b>10³ range</b> just below the threshold. Where that threshold really is, the lab will find out.</p>
+      <p class="small muted" style="margin-top:1.6mm;"><b style="color:#0E3F3C;">Next:</b> 90 printed devices at 9 rGO loadings, starting 27 Nov 2026. Results by Feb 2027.</p>
+    </div>
+  </div>
+</div>
+
+<!-- CTA FOOTER -->
+<div class="cta">
+  <div class="qr"><img src="qr.svg" alt="QR code to github.com/Mohammed200923/cs-rgo-memristor-sim"></div>
+  <div style="flex:1;">
+    <div class="eyebrow" style="color:#F2A58F;">SCAN ME</div>
+    <h2 style="margin-top:1mm;">See the code, the data and every number</h2>
+    <p class="muted" style="margin-top:1.2mm;">Then come and ask us anything at our booth. We love the hard questions.</p>
+    <p style="margin-top:1.2mm; font-size:7.6pt;"><b style="color:#F2A58F;">Team</b> · Mohammed Khaled Albadrani · Maan Mohamad Alsulaimani · Faez Kurdi</p>
+    <p class="refs">[1] IEA, Energy and AI, 2025 · [25] Boroumand et al., ASPLOS 2018 · Closest work: Zhao et al., InfoMat 2022; Chen et al., InfoMat 2025; Min &amp; Cho, Micromachines 2021 · github.com/Mohammed200923/cs-rgo-memristor-sim</p>
+  </div>
+</div>
+
+</body></html>
